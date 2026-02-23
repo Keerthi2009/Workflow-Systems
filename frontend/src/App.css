@@ -1,10 +1,15 @@
-# General Layout
+/* General Layout  */
+body{
+  padding: 0;
+  margin: 0 auto;
+  overflow: hidden;
+}
 .container {
   max-width: 900px;
   margin: 2rem auto;
   background: #fff;
   border-radius: 16px;
-  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
   padding: 2rem 2.5rem;
 }
 
@@ -27,7 +32,7 @@
   border-radius: 12px;
   padding: 1.5rem 1rem;
   margin-bottom: 1rem;
-  box-shadow: 0 2px 8px rgba(100,108,255,0.04);
+  box-shadow: 0 2px 8px rgba(100, 108, 255, 0.04);
 }
 
 .stats-grid {
@@ -39,7 +44,7 @@
 .stat-card {
   background: #fff;
   border-radius: 10px;
-  box-shadow: 0 2px 8px rgba(100,108,255,0.08);
+  box-shadow: 0 2px 8px rgba(100, 108, 255, 0.08);
   padding: 1.5rem 2rem;
   min-width: 160px;
   text-align: center;
@@ -59,7 +64,7 @@ form {
   background: #fff;
   border-radius: 10px;
   padding: 1.5rem 2rem;
-  box-shadow: 0 2px 8px rgba(100,108,255,0.04);
+  box-shadow: 0 2px 8px rgba(100, 108, 255, 0.04);
 }
 
 form label {
@@ -67,7 +72,8 @@ form label {
   margin-bottom: 0.3em;
 }
 
-form input, form select {
+form input,
+form select {
   padding: 0.5em 1em;
   border-radius: 6px;
   border: 1px solid #d0d7de;
@@ -82,7 +88,7 @@ form button[type="submit"] {
   font-weight: 600;
   padding: 0.7em 2em;
   margin-top: 0.5em;
-  box-shadow: 0 2px 8px rgba(100,108,255,0.08);
+  box-shadow: 0 2px 8px rgba(100, 108, 255, 0.08);
 }
 
 form button[type="button"] {
@@ -92,7 +98,8 @@ form button[type="button"] {
   margin-left: 0.5em;
 }
 
-ul, ol {
+ul,
+ol {
   list-style: none;
   padding: 0;
 }
@@ -105,7 +112,7 @@ li {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  box-shadow: 0 1px 4px rgba(100,108,255,0.04);
+  box-shadow: 0 1px 4px rgba(100, 108, 255, 0.04);
 }
 
 li strong {
@@ -120,7 +127,9 @@ li button {
   padding: 0.4em 1em;
   border-radius: 6px;
   font-size: 0.95em;
-  transition: background 0.2s, color 0.2s;
+  transition:
+    background 0.2s,
+    color 0.2s;
 }
 li button:hover {
   background: #646cff;
@@ -167,4 +176,15 @@ li button:hover {
 
 .read-the-docs {
   color: #888;
+}
+
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.login-form{
+  border:1px solid #777;
+  background-color: #cad1ed;
 }

@@ -1,6 +1,5 @@
-
-import React, { useEffect, useState } from 'react';
-import * as workflowApi from '../../api/workflow.api';
+import React, { useEffect, useState } from "react";
+import * as workflowApi from "../../api/workflow.api";
 
 const RequestHistory: React.FC = () => {
   const [requests, setRequests] = useState<any[]>([]);
@@ -15,7 +14,7 @@ const RequestHistory: React.FC = () => {
         const data = await workflowApi.getMyRequests();
         setRequests(data);
       } catch (err: any) {
-        setError(err.message || 'Failed to fetch requests');
+        setError(err.message || "Failed to fetch requests");
       } finally {
         setLoading(false);
       }
@@ -24,7 +23,7 @@ const RequestHistory: React.FC = () => {
   }, []);
 
   if (loading) return <p>Loading...</p>;
-  if (error) return <p style={{ color: 'red' }}>{error}</p>;
+  if (error) return <p style={{ color: "red" }}>{error}</p>;
 
   return (
     <div>
@@ -33,7 +32,7 @@ const RequestHistory: React.FC = () => {
         <p>No requests found</p>
       ) : (
         <ul>
-          {requests.map(r => (
+          {requests.map((r) => (
             <li key={r.id}>
               <strong>{r.Workflow?.name}</strong> - Status: {r.status}
               <ul>

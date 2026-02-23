@@ -1,6 +1,5 @@
-
-import React, { useEffect, useState } from 'react';
-import * as workflowApi from '../../api/workflow.api';
+import React, { useEffect, useState } from "react";
+import * as workflowApi from "../../api/workflow.api";
 
 const ApprovalHistory: React.FC = () => {
   const [approvals, setApprovals] = useState<any[]>([]);
@@ -15,7 +14,7 @@ const ApprovalHistory: React.FC = () => {
         const data = await workflowApi.getPendingApprovals();
         setApprovals(data);
       } catch (err: any) {
-        setError(err.message || 'Failed to fetch approvals');
+        setError(err.message || "Failed to fetch approvals");
       } finally {
         setLoading(false);
       }
@@ -24,7 +23,7 @@ const ApprovalHistory: React.FC = () => {
   }, []);
 
   if (loading) return <p>Loading...</p>;
-  if (error) return <p style={{ color: 'red' }}>{error}</p>;
+  if (error) return <p style={{ color: "red" }}>{error}</p>;
 
   return (
     <div>
@@ -33,7 +32,7 @@ const ApprovalHistory: React.FC = () => {
         <p>No approvals found</p>
       ) : (
         <ul>
-          {approvals.map(a => (
+          {approvals.map((a) => (
             <li key={a.id}>
               <strong>{a.Request.Workflow?.name}</strong> - Status: {a.status}
             </li>

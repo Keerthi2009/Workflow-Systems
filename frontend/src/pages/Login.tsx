@@ -34,7 +34,8 @@ const Login = () => {
   }, [token, user, navigate]);
 
   return (
-    <form onSubmit={handleSubmit}>
+    <main className="login-page">
+    <form onSubmit={handleSubmit} className="login-form">
       <h2>Login</h2>
 
       <input
@@ -55,6 +56,8 @@ const Login = () => {
         {loading ? 'Logging in...' : 'Login'}
       </button>
     </form>
+
+    </main>
   );
 };
 

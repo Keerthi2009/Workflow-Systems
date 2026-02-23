@@ -1,7 +1,6 @@
-
-import React from 'react';
-import RequestForm from '../features/workflow/RequestForm';
-import RequestHistory from '../features/workflow/RequestHistory';
+import React from "react";
+import RequestForm from "../features/workflow/RequestForm";
+import RequestHistory from "../features/workflow/RequestHistory";
 
 const Dashboard: React.FC = () => {
   return (
@@ -9,7 +8,7 @@ const Dashboard: React.FC = () => {
       <header className="dashboard-header">
         <h1>Dashboard</h1>
       </header>
-      
+
       <main className="dashboard-main">
         <section className="dashboard-section stats">
           <h2>Statistics</h2>

@@ -1,6 +1,5 @@
-
-import PendingApprovals from '../features/workflow/PendingApprovals';
-import ApprovalHistory from '../features/workflow/ApprovalHistory';
+import PendingApprovals from "../features/workflow/PendingApprovals";
+import ApprovalHistory from "../features/workflow/ApprovalHistory";
 
 const ManagerDashboard = () => {
   return (
